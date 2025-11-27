@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Your Name — Personal Brand</title>
+
+    <!-- Apple-Style Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@200;300;400;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --text-dark: #000;
+            --text-light: #555;
+            --accent: #0071e3; /* Apple blue */
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #fff;
+            color: var(--text-dark);
+            overflow-x: hidden;
+        }
+
+        /* NAVIGATION */
+        nav {
+            width: 100%;
+            padding: 20px 60px;
+            position: fixed;
+            z-index: 999;
+            backdrop-filter: blur(20px);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h1 {
+            font-weight: 600;
+            letter-spacing: -1px;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: var(--text-dark);
+            font-weight: 400;
+            font-size: 14px;
+        }
+
+        /* HERO */
+        .hero {
+            min-height: 100vh;
+            padding: 100px 60px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .hero-text h1 {
+            font-size: 4.5rem;
+            font-weight: 700;
+            line-height: 1.1;
+            letter-spacing: -3px;
+        }
+
+        .hero-text p {
+            margin: 25px 0;
+            font-size: 1.3rem;
+            color: var(--text-light);
+        }
+
+        .hero-btn {
+            padding: 14px 32px;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1rem;
+            transition: 0.3s ease;
+        }
+
+        .hero-btn:hover {
+            background: #005bbd;
+        }
+
+        .hero img {
+            width: 430px;
+            border-radius: 30px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.1);
+        }
+
+        /* SECTION TITLE */
+        .section-title {
+            text-align: center;
+            font-size: 2.8rem;
+            margin-bottom: 50px;
+            font-weight: 700;
+            letter-spacing: -1px;
+        }
+
+        /* ABOUT */
+        #about {
+            padding: 120px 60px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 60px;
+        }
+
+        #about p {
+            max-width: 580px;
+            color: var(--text-light);
+            font-size: 1.2rem;
+            line-height: 1.7;
+        }
+
+        #about img {
+            width: 330px;
+            border-radius: 20px;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.08);
+        }
+
+        /* PORTFOLIO */
+        #portfolio {
+            padding: 120px 60px;
+        }
+
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit,minmax(300px,1fr));
+            gap: 35px;
+        }
+
+        .portfolio-grid img {
+            width: 100%;
+            border-radius: 20px;
+            transition: 0.3s ease;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.08);
+        }
+
+        .portfolio-grid img:hover {
+            transform: scale(1.03);
+        }
+
+        /* CONTACT */
+        #contact {
+            padding: 120px 60px;
+            text-align: center;
+        }
+
+        #contact button {
+            padding: 16px 36px;
+            background: var(--accent);
+            color: #fff;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+        }
+
+        /* ANIMATIONS */
+        .fade {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: 1s ease;
+        }
+
+        .show {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* RESPONSIVE */
+        @media (max-width: 900px) {
+            nav { padding: 20px 30px; }
+            .hero {
+                flex-direction: column;
+                text-align: center;
+                padding-top: 160px;
+            }
+            .hero-text h1 { font-size: 3rem; }
+            .hero img { width: 300px; }
+            #about { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- NAV -->
+    <nav>
+        <h1>YourBrand</h1>
+        <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#portfolio">Portfolio</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero fade" id="hero">
+        <div class="hero-text">
+            <h1>Your Name</h1>
+            <p>Creative Designer & Premium Visual Storyteller</p>
+            <button class="hero-btn">Work With Me</button>
+        </div>
+
+        <img src="https://via.placeholder.com/450x550.png" alt="Your Photo">
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about" class="fade">
+        <img src="https://via.placeholder.com/330x430.png" alt="">
+        <p>
+            I create minimal, premium, and visually clean brand experiences inspired by simplicity and elegance.  
+            My work blends Apple-like aesthetics with modern storytelling—resulting in digital experiences that feel smooth, elegant, and timeless.
+        </p>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio" class="fade">
+        <h2 class="section-title">Featured Work</h2>
+        <div class="portfolio-grid">
+            <img src="https://via.placeholder.com/500.png" alt="">
+            <img src="https://via.placeholder.com/500.png" alt="">
+            <img src="https://via.placeholder.com/500.png" alt="">
+            <img src="https://via.placeholder.com/500.png" alt="">
+        </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="fade">
+        <h2 class="section-title">Let's Work Together</h2>
+        <button>Contact Me</button>
+    </section>
+
+    <!-- JS for fade-in animations -->
+    <script>
+        const fades = document.querySelectorAll('.fade');
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(entry => {
+                if(entry.isIntersecting) entry.target.classList.add('show');
+            });
+        }, { threshold: 0.3 });
+
+        fades.forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
